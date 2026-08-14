@@ -1,0 +1,6 @@
+WASD Fix 2:
+- Replaced the client Minecraft.tick mixin with Fabric ClientTickEvents.END_CLIENT_TICK.
+- Client now sends ride input only while the local player is riding a Mob.
+- Fixed A/D sign.
+- Server control no longer relies on Mob.getControllingPassenger(); it uses the actual first passenger.
+- Server still receives the input through the custom payload and moves the mob.

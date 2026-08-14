@@ -1,0 +1,9 @@
+The build failed because the Modrinth Maven repository was missing.
+The dependencies use the official Modrinth Maven coordinates for Mod Menu
+18.0.0 and YACL 3.9.6+26.1-fabric.
+
+Also fixed the 26.1.2 mapping calls from ServerPlayer.serverLevel() to
+ServerPlayer.level().
+
+Run:
+    gradle.bat clean build
